@@ -1,4 +1,4 @@
-<img src = "https://i.postimg.cc/zBvCL87Y/cad-coat-of-arms-logo.png" height = "64"> &nbsp; <img src = "https://i.postimg.cc/zvqCqJ90/preserves-logo.png" height = "64"> 
+<img src = "https://confoederatio.org/gfx/interface/logos/cad_coat_of_arms_logo.png" height = "64"> &nbsp; <img src = "https://confoederatio.org/gfx/interface/logos/preserves_coat_of_arms_logo.png" height = "64"> 
 
 ---
 
